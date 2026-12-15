@@ -61,7 +61,7 @@
     "webpack-cli": "^3.1.2",
     "@wdio/cli": "^7.13.0",
     "@wdio/selenium-standalone-service": "^7.13.2",
-    "chromedriver": "93.0.1",
+    "chromedriver": "119.0.1",
     "codeceptjs": "^2.6.11",
     "webdriverio": "^7.12.5",
     "yarn": "^1.17.3"
